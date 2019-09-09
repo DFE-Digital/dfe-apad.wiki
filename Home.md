@@ -1,1 +1,1 @@
-Welcome to the dfe-apad wiki!
+The APAD collection, completed by users in local authorities, has been identified as a potential candidate collection to be built using user-centric design methodologies and GDS principles in order to transition from a COLLECT form to a digital service which will send data directly to the ’send date to DfE‘ API.
